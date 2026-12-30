@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.env
+.env.*
+*.pem
+*.key
+.vscode/
+.idea/
+data/*
+gradio_config.json
+*.log
+.DS_Store
